@@ -7,7 +7,6 @@ const serviceGraph = Object.entries(services).map(([key, service]) => ({
   "@type": "Service",
   "@id": new URL(`#${key}`, site.url).href,
   name: service.name,
-  description: service.description,
   url: service.href,
   provider: { "@id": organizationId },
 }));

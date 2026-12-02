@@ -239,13 +239,6 @@ section { scroll-margin-top: 24px; }
   line-height: 1.75;
 }
 
-.about-copy a {
-  color: var(--ink);
-  font-weight: 650;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .services { padding-block: clamp(66px, 8vw, 112px); }
 
 .service-gallery {
@@ -441,49 +434,19 @@ section { scroll-margin-top: 24px; }
 }
 
 .social-icon {
-  position: relative;
-  display: grid;
-  place-items: center;
-}
-
-.social-icon-instagram {
-  width: 17px;
-  height: 17px;
-  border: 1.6px solid currentColor;
-  border-radius: 5px;
-}
-
-.social-icon-instagram::before {
-  width: 7px;
-  height: 7px;
-  border: 1.5px solid currentColor;
-  border-radius: 50%;
-  content: "";
-}
-
-.social-icon-instagram::after {
-  position: absolute;
-  top: 2px;
-  right: 2px;
-  width: 2px;
-  height: 2px;
-  border-radius: 50%;
   background: currentColor;
-  content: "";
+  width: 22px;
+  height: 22px;
+  mask-position: center;
+  mask-size: contain;
+  mask-repeat: no-repeat;
 }
 
-.social-icon-youtube {
-  width: 19px;
-  height: 13px;
-  border: 1.5px solid currentColor;
-  border-radius: 4px;
-}
-
-.social-icon-youtube::before {
-  margin-inline-start: 1px;
-  border-block: 3px solid transparent;
-  border-inline-start: 5px solid currentColor;
-  content: "";
+@media (forced-colors: active) {
+  .social-icon {
+    forced-color-adjust: none;
+    background: LinkText;
+  }
 }
 
 .company-details { border-block: 1px solid #454545; }

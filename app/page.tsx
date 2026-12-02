@@ -76,10 +76,7 @@ export default function Home() {
             <h2 className="section-title" id="about-title" lang="en" data-reveal>About us</h2>
             <div className="about-text" data-reveal>
               <p className="about-lead">펫브릿지코어는 반려생활과 데일리 콘텐츠 분야에서 서비스를 기획하고 운영합니다.</p>
-              <p className="about-copy">
-                <a href={services.kkosunbox.href} target="_blank" rel="noopener noreferrer">{services.kkosunbox.name}</a>는 {services.kkosunbox.description}
-                {" "}<a href={services.woonpick.href} target="_blank" rel="noopener noreferrer">{services.woonpick.name}</a>은 {services.woonpick.description}
-              </p>
+              <p className="about-copy">반려견에게 어떤 간식을 줄지, 오늘 하루를 어떻게 바라볼지처럼 일상에서 자주 마주치는 질문에서 출발합니다. 각자의 상황에 맞는 답을 쉽게 찾을 수 있도록 서비스를 만듭니다.</p>
             </div>
             <div className="about-image" data-reveal>
               <Image src="/images/about-studio.webp" alt="" fill />
@@ -154,7 +151,11 @@ export default function Home() {
                           aria-label={`${service.name} ${link.label}`}
                           title={`${service.name} ${link.label}`}
                         >
-                          <span className={`social-icon social-icon-${link.platform}`} aria-hidden="true" />
+                          <span
+                            className={`social-icon social-icon-${link.platform}`}
+                            style={{ maskImage: `url(${link.icon})` }}
+                            aria-hidden="true"
+                          />
                         </a>
                       </li>
                     ))}

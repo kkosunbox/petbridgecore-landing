@@ -27,16 +27,29 @@ export const services = {
   kkosunbox: {
     name: "꼬순박스",
     href: "https://kkosunbox.com",
-    description: "반려견에게 맞는 수제간식을 골라 정기적으로 받아볼 수 있는 서비스입니다.",
-    socialLinks: [{ platform: "instagram", label: "Instagram", href: "https://www.instagram.com/kkosunbox/" }],
+    socialLinks: [{
+      platform: "instagram",
+      label: "Instagram",
+      href: "https://www.instagram.com/kkosunbox/",
+      icon: "/icons/social/kkosunbox-instagram.svg",
+    }],
   },
   woonpick: {
     name: "운Pick",
     href: "https://woonpick.com",
-    description: "사주, 점성술, MBTI, 타로로 오늘의 운세를 살펴볼 수 있는 서비스입니다.",
     socialLinks: [
-      { platform: "instagram", label: "Instagram", href: "https://www.instagram.com/woonpick.official/" },
-      { platform: "youtube", label: "YouTube", href: "https://www.youtube.com/@woonpickkr" },
+      {
+        platform: "instagram",
+        label: "Instagram",
+        href: "https://www.instagram.com/woonpick.official/",
+        icon: "/icons/social/woonpick-instagram.svg",
+      },
+      {
+        platform: "youtube",
+        label: "YouTube",
+        href: "https://www.youtube.com/@woonpickkr",
+        icon: "/icons/social/woonpick-youtube.svg",
+      },
     ],
   },
 } as const;
