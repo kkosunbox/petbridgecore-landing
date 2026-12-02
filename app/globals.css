@@ -245,8 +245,8 @@ section { scroll-margin-top: 24px; }
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, .9fr) minmax(0, 1.65fr);
   grid-template-areas:
-    "dog mascot app"
-    "dog mascot snack"
+    "dog snack app"
+    "dog snack mascot"
     "box box widget";
   grid-auto-rows: clamp(170px, 20vw, 250px);
   gap: clamp(10px, 1.4vw, 20px);
@@ -569,11 +569,11 @@ section { scroll-margin-top: 24px; }
   .about-inner { grid-template-columns: 1fr; grid-template-areas: "title" "text" "photo"; gap: 20px; }
   .service-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "dog mascot" "app app" "snack box" "widget widget";
-    grid-template-rows: clamp(168px, 49vw, 290px) auto clamp(136px, 39vw, 230px) auto;
+    grid-template-areas: "dog snack" "box box" "app app" "mascot widget";
+    grid-template-rows: clamp(168px, 49vw, 290px) auto auto clamp(136px, 39vw, 230px);
   }
+  .service-tile-box { aspect-ratio: 2.35; }
   .service-tile-app { aspect-ratio: 1.7; }
-  .service-tile-widget { aspect-ratio: 2; }
   .service-visit { right: 8px; bottom: 8px; }
   .principle-list li { grid-template-columns: 1fr; gap: 8px; }
   .footer-top { flex-direction: column; align-items: flex-start; gap: 12px; }

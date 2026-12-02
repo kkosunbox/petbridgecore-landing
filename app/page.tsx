@@ -5,10 +5,10 @@ import { StructuredData } from "./structured-data";
 
 const servicePhotos = [
   { area: "dog", service: "kkosunbox", image: "/images/kkosunbox-dog.webp" },
-  { area: "mascot", service: "woonpick", image: "/images/woonpick-mascot.webp" },
-  { area: "app", service: "woonpick", image: "/images/woonpick.webp" },
   { area: "snack", service: "kkosunbox", image: "/images/kkosunbox.webp" },
   { area: "box", service: "kkosunbox", image: "/images/kkosunbox-package.webp" },
+  { area: "app", service: "woonpick", image: "/images/woonpick.webp" },
+  { area: "mascot", service: "woonpick", image: "/images/woonpick-mascot.webp" },
   { area: "widget", service: "woonpick", image: "/images/woonpick-widget.webp" },
 ] as const;
 
