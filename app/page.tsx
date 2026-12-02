@@ -1,4 +1,6 @@
 import Image from "next/image";
+import { Fragment, type CSSProperties } from "react";
+import { HeroMotion } from "./hero-motion";
 import { ScrollReveal } from "./scroll-reveal";
 import { company, services, site } from "./site";
 import { StructuredData } from "./structured-data";
@@ -30,6 +32,15 @@ const principles = [
   },
 ] as const;
 
+function SplitWords({ text, offset = 0 }: { text: string; offset?: number }) {
+  return text.split(" ").map((word, index) => (
+    <Fragment key={index}>
+      {index > 0 && " "}
+      <span className="w"><span style={{ "--i": index + offset } as CSSProperties}>{word}</span></span>
+    </Fragment>
+  ));
+}
+
 function Wordmark() {
   return (
     <a className="wordmark" href="#top" aria-label={`${site.name} 홈`}>
@@ -43,6 +54,7 @@ export default function Home() {
     <div id="top">
       <StructuredData />
       <ScrollReveal />
+      <HeroMotion />
       <a className="skip-link" href="#main">본문 바로가기</a>
       <header className="site-header content-shell">
         <Wordmark />
@@ -65,10 +77,14 @@ export default function Home() {
           />
           <div className="hero-copy">
             <p className="eyebrow">{site.koreanName}</p>
-            <h1 id="intro-title" lang="en"><span>More joy in</span>{" "}<span>the everyday.</span></h1>
+            <h1 id="intro-title" lang="en">
+              <span className="line"><SplitWords text="More joy in" /></span>{" "}
+              <span className="line"><SplitWords text="the everyday." offset={3} /></span>
+            </h1>
             <p className="hero-description">매일 다시 찾고 싶은 경험을 만듭니다.</p>
             <a className="hero-link" href="#services">서비스 둘러보기</a>
           </div>
+          <div className="hero-scroll" aria-hidden="true"><span lang="en">Scroll</span></div>
         </section>
 
         <section className="about" id="about" aria-labelledby="about-title">
